@@ -5,17 +5,17 @@ import "./styles.css"
 interface Props {
     heading?: string,
     lede?: string,
-    theme: "default" | "light"
+    theme: "light" | "dark"
 }
 
-const { heading = "An Effective Marketing Headline", lede = "This is just placeholder text. Don’t be alarmed, this is just here to fill up space since your finalized copy isn’t ready yet. Once we have your content finalized, we’ll replace this placeholder text with your real content.", theme = "default" } = Astro.props as Props;
+const { heading = "An Effective Marketing Headline", lede = "This is just placeholder text. Don’t be alarmed, this is just here to fill up space since your finalized copy isn’t ready yet. Once we have your content finalized, we’ll replace this placeholder text with your real content.", theme = "light" } = Astro.props as Props;
 
 // inport components
 import Input from "../input.astro";
 import Button from "../button.astro";
 ---
 
-<article class="marketing-optin">
+<article class="marketing-optin" data-marketing-optin-theme={theme}>
     <div class="marketing-optin__inner-wrapper">
         <div class="marketing-optin__content-wrapper">
             <h3 class="marketing-optin__heading">{heading}</h3>

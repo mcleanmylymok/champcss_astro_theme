@@ -52,12 +52,11 @@
     padding: var(--btn-padding);
     font-weight: var(--btn-font-weight);
     border-radius: var(--btn-radius);
-
-    &:hover,
-    &:focus {
-      background-color: var(--primary-900__trans-900);
-      transition: var(--btn-animation);
-    }
+  }
+  .standard-card__btn:hover,
+  .standard-card__btn:focus {
+    background-color: var(--primary-900__trans-900);
+    transition: var(--btn-animation);
   }
 
   /* Variants */
@@ -96,8 +95,6 @@
 
 /* Modifier Classes */
 @layer card-extras {
-
-
   /* Accent Headline class */
   .standard-card__lead {
     order: -1;
@@ -124,10 +121,9 @@
     order: -1;
     overflow: hidden;
     border-radius: var(--site-radius);
-
-    img {
-      object-fit: cover;
-      aspect-ratio: 1/1;
-    }
+  }
+  .standard-card__media img {
+    object-fit: cover;
+    aspect-ratio: 1/1;
   }
 }

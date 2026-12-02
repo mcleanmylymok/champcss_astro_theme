@@ -19,18 +19,16 @@
   [data-btn] {
     padding: var(--btn-padding);
     border-radius: var(--btn-radius);
-    transition: var(---btn-animation);
+    transition: var(--btn-animation);
   }
   .standard-btn {
     background-color: var(--primary-btn-bg);
     color: var(--primary-btn-color);
-
     font-weight: var(--primary-btn-font-weight);
-
-    &:hover,
-    &:focus {
-      background-color: var(--primary-btn-hover-bg);
-    }
+  }
+  .standard-btn:hover,
+  .standard-btn:focus {
+    background-color: var(--primary-btn-hover-bg);
   }
 
   /* variants */
@@ -38,11 +36,10 @@
     background-color: var(--secondary-btn-bg);
     color: var(--secondary-btn-color);
     font-weight: var(--secondary-btn-font-weight);
-
-    &:hover,
-    &:focus {
-      background-color: var(--secondary-btn-hover-bg);
-    }
+  }
+  .btn-secondary:hover,
+  .btn-secondary:focus {
+    background-color: var(--secondary-btn-hover-bg);
   }
 
   .btn-tertiary {
@@ -50,43 +47,41 @@
     color: var(--tertiary-btn-color);
     font-weight: var(--tertiary-btn-font-weight);
     border-radius: var(--tertiary-btn-radius);
-
-    &:hover,
-    &:focus {
-      background-color: var(--tertiary-btn-hover-bg);
-    }
+  }
+  .btn-tertiary:hover,
+  .btn-tertiary:focus {
+    background-color: var(--tertiary-btn-hover-bg);
   }
 
   .btn-neutral {
     background-color: var(--surface-dark);
     color: var(--white);
-
-    &:hover,
-    &:focus {
-      background-color: var(--surface-mid);
-    }
   }
+  .btn-neutral:hover,
+  .btn-neutral:focus {
+    background-color: var(--surface-mid);
+  }
+
   .btn-neutral-light {
     background-color: var(--white);
     color: var(--surface-dark);
-
-    &:hover,
-    &:focus {
-      background-color: var(--surface-light);
-    }
   }
+  .btn-neutral-light:hover,
+  .btn-neutral-light:focus {
+    background-color: var(--surface-light);
+  }
+
   /* Outlines */
   .btn-outline-primary {
     --btn-theme: var(--primary-mid);
     border: 3px solid var(--btn-theme);
     background-color: transparent;
     color: var(--btn-theme);
-
-    &:hover,
-    &:focus {
-      background-color: var(--btn-theme);
-      color: var(--white);
-    }
+  }
+  .btn-outline-primary:hover,
+  .btn-outline-primary:focus {
+    background-color: var(--btn-theme);
+    color: var(--white);
   }
 
   .btn-outline-secondary {
@@ -94,12 +89,11 @@
     border: 3px solid var(--btn-theme);
     background-color: transparent;
     color: var(--btn-theme);
-
-    &:hover,
-    &:focus {
-      background-color: var(--btn-theme);
-      color: var(--white);
-    }
+  }
+  .btn-outline-secondary:hover,
+  .btn-outline-secondary:focus {
+    background-color: var(--btn-theme);
+    color: var(--white);
   }
 
   .btn-outline-tertiary {
@@ -107,12 +101,11 @@
     border: 3px solid var(--btn-theme);
     background-color: transparent;
     color: var(--btn-theme);
-
-    &:hover,
-    &:focus {
-      background-color: var(--btn-theme);
-      color: var(--white);
-    }
+  }
+  .btn-outline-tertiary:hover,
+  .btn-outline-tertiary:focus {
+    background-color: var(--btn-theme);
+    color: var(--white);
   }
 
   .btn-outline-neutral {
@@ -120,26 +113,26 @@
     border: 3px solid var(--btn-theme);
     background-color: transparent;
     color: var(--btn-theme);
-
-    &:hover,
-    &:focus {
-      background-color: var(--btn-theme);
-      color: var(--white);
-    }
   }
+  .btn-outline-neutral:hover,
+  .btn-outline-neutral:focus {
+    background-color: var(--btn-theme);
+    color: var(--white);
+  }
+
   .btn-neutral-light-outline {
     --btn-theme: var(--white);
     border: 3px solid var(--btn-theme);
     background-color: transparent;
     color: var(--btn-theme);
-
-    &:hover,
-    &:focus {
-      background-color: var(--btn-theme);
-      color: var(--black);
-    }
   }
-  /* Automatic button styling  */
+  .btn-neutral-light-outline:hover,
+  .btn-neutral-light-outline:focus {
+    background-color: var(--btn-theme);
+    color: var(--black);
+  }
+
+  /* Automatic button styling */
   [class$="-btn"] {
     padding: var(--btn-padding);
     font-weight: var(--btn-font-weight);

@@ -37,10 +37,9 @@
     color: var(--white);
     border-radius: var(--radius-sm);
     border: 0;
-
-    &:hover {
-      background-color: var(--site-hover-color);
-    }
+  }
+  .skip:hover {
+    background-color: var(--site-hover-color);
   }
   .skip-to-main:focus {
     left: 8%;
