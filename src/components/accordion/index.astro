@@ -1,0 +1,33 @@
+---
+// importing css
+import "./styles.css"
+// accordion props
+interface AccordionItem {
+    question: string;
+    answer: string;
+}
+
+// component props
+interface Props {
+    items: AccordionItem[];
+    mode?: "single" | "multiple";
+    groupName: string;
+}
+
+// destructuring 
+const { items, mode = "single", groupName } = Astro.props;
+---
+
+<article class="accordion">
+    {
+        items.map((i) => (
+            <details
+                class="accordion__item"
+                name={mode === "single" ? groupName : undefined}
+            >
+                <summary class="accordion__question">{i.question}</summary>
+                <div class="accordion__answer-wrapper"><p>{i.answer}</p></div>
+            </details>
+        ))
+    }
+</article>

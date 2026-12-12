@@ -38,7 +38,7 @@
     --site-header-timing-function
   );
   --site-header-navlink-rollover-duration: 0.3s;
-  --site-header-navlink-rollover-bg: var(--site-color;, #000);
+  --site-header-navlink-rollover-bg: var(--site-color, #000);
 
   /* Code */
   padding: var(--site-header-padding-block) var(--site-header-padding-block);
@@ -123,7 +123,7 @@
     border-radius: var(--primary-btn-radius);
     transition: var(--primary-btn-animation);
 
-    &::hover,
+    &:hover,
     &:focus-visible {
       background-color: var(--primary-btn-hover-bg);
       color: var(--primary-btn-hover-color);

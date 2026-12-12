@@ -1,0 +1,46 @@
+.accordion {
+    --accordion-gap: var(--gap-sm);
+    --accordion-question-padding: var(--sp-100);
+    --accordion-font-weight: var(--fw-bold);
+    --accordion-arrow-thickness: 2px;
+    --accordion-arrow-line-style: solid;
+    --accordion-arrow-color: var(--black);
+    --accordion-arrow-style: var(--accordion-arrow-thickness) var(--accordion-arrow-line-style) var(--accordion-arrow-color);
+}
+
+
+/* Question  */
+.accordion__question {
+    cursor: pointer;
+    display: flex;
+    align-items: center;;
+    justify-content: space-between;
+    gap: var(--accordion-gap);
+    padding: var(--accordion-question-padding);
+    font-weight: var(--accordion-font-weight);
+    list-style: none
+}
+.accordion__answer-wrapper {
+    padding-inline: var(--accordion-question-padding);
+}
+
+/* remove the default arro*/
+.accordion__question::-webkit-details-marker {
+    display: none;
+}
+
+/* Creating a custom one */
+.accordion__question::after {
+    content: "";
+    flex: 0 0 0 0.5rem;
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    border-right: var(--accordion-arrow-style);
+    border-bottom: var(--accordion-arrow-line-style);
+    transform: rotate(45deg);
+    transition: transform 160ms ease;
+}
+
+.accordion__item[open] > .accordion__question::after {
+    transform: rotate(225deg);
+}

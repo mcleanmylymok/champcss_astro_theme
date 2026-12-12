@@ -1,0 +1,25 @@
+/* styles for the countdown component  */
+.countdown {
+    --countdown-gap: var(--gap-md);
+    --countdown-method-gap: var(--gap-sm);
+    --countdown-unit-number-size: var(--fs-links);
+    --countdown-unit-label-size: var(--fs-p);
+    --countdown-number-font-weight: var(--fw-bold);
+    --countdown-number-color: var(--primary-dark);
+}
+.countdown__timer {
+    display: flex;
+    gap: var(--countdown-gap);
+}
+.countdown__timer-method {
+    display: grid;
+    gap: var(--countdown-method-gap);
+}
+.countdown__timer-method-unit {
+    font-size: var(--countdown-unit-number-size);
+    font-weight: var(--countdown-number-font-weight);
+    color: var(--countdown-number-color);
+}
+.countdown__timer-method-label {
+    font-size: var(--countdown-unit-label-size)
+}

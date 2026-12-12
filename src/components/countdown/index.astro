@@ -1,0 +1,31 @@
+---
+import "./styles.css"
+interface Props {
+    date: string;
+}
+const {date} = Astro.props;
+---
+
+<article class="countdown" data-target-date={date}>
+    <div class="countdown__timer" aria-live="off">
+        <div class="countdown__timer-method">
+        <span class="countdown__timer-method-unit" data-month>0</span>
+            <p class="countdown__timer-method-label">Months</p>
+        </div>
+
+        <div class="countdown__timer-method">
+        <span class="countdown__timer-method-unit" data-weeks>0</span>
+            <p class="countdown__timer-method-label">Weeks</p>
+        </div>
+
+        <div class="countdown__timer-method">
+        <span class="countdown__timer-method-unit" data-days>0</span>
+            <p class="countdown__timer-method-label">Days</p>
+            </div>
+
+            </div>
+</article>
+
+<script>
+    import "./app.js"
+</script>
